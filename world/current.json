@@ -1,29 +1,29 @@
 {
   "active_lineage": "zerrfeit/PHYLUM",
   "clocks": {
-    "climate": 0.945,
-    "ecology": 356,
-    "ecology_days": 5026.0,
-    "evolution": 4.86,
-    "evolution_years": 13.96111,
-    "geology": 0.162
+    "climate": 0.98,
+    "ecology": 381,
+    "ecology_days": 5040.0,
+    "evolution": 5.04,
+    "evolution_years": 14.0,
+    "geology": 0.168
   },
   "cortex": {
     "canonical_llm_enabled": false,
     "compressed_cohorts": 81,
     "last_actions": {
-      "avoid": 29,
-      "explore": 63,
-      "forage": 24,
-      "mate": 56,
-      "rest": 15,
-      "socialize": 54
+      "avoid": 23,
+      "explore": 67,
+      "forage": 27,
+      "mate": 53,
+      "rest": 18,
+      "socialize": 52
     },
-    "lifetime_decisions": 72480,
-    "mean_controller_gate": 0.13289,
+    "lifetime_decisions": 74902,
+    "mean_controller_gate": 0.13296,
     "mean_hidden_neurons": 4.0,
-    "mean_plasticity": 0.22026,
-    "resolved_brains": 241,
+    "mean_plasticity": 0.22033,
+    "resolved_brains": 240,
     "schema": 1
   },
   "created_utc": "2026-08-08T22:26:00+00:00",
@@ -35,8 +35,8 @@
     "started_generation": 0
   },
   "extinct_species": 0,
-  "generation": 380,
-  "last_evolved_utc": "2026-11-29T07:19:04+00:00",
+  "generation": 381,
+  "last_evolved_utc": "2026-11-29T20:27:40+00:00",
   "living_species": 3,
   "name": "PHYLUM",
   "next_pathogen_id": 7,
@@ -62,7 +62,7 @@
   "statistics": {
     "active_pathogens": 6,
     "competition_links": 0,
-    "largest_population_ever": 863.48,
+    "largest_population_ever": 869.44,
     "largest_range_ever": 37,
     "most_descendants": "pale filament",
     "oldest_living_lineage": "pale filament",
@@ -86,29 +86,29 @@
       "ruins": 0
     }
   },
-  "total_population": 1395.18,
+  "total_population": 1400.95,
   "vivarium": {
     "checkpoint_days": 14,
     "cohorts": 81,
-    "explicit_organisms": 241,
+    "explicit_organisms": 240,
     "last_checkpoint": {
-      "births": 22.624,
+      "births": 24.088,
       "death_causes": {
-        "age": 21.052
+        "age": 18.323
       },
-      "deaths": 21.052,
+      "deaths": 18.323,
       "extreme_weather_days": 0,
-      "observation_index": 380,
+      "observation_index": 381,
       "observed_predation": 0,
-      "population_after": 1395.185,
-      "population_before": 1393.613,
-      "sim_day_end": 5026.0,
-      "sim_day_start": 5012.0,
+      "population_after": 1400.95,
+      "population_before": 1395.185,
+      "sim_day_end": 5040.0,
+      "sim_day_start": 5026.0,
       "simulated_days": 14
     },
-    "observation_index": 380,
+    "observation_index": 381,
     "schema": 1,
-    "sim_day": 5026.0,
-    "sim_year": 13.9611
+    "sim_day": 5040.0,
+    "sim_year": 14.0
   }
 }
