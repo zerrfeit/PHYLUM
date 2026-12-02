@@ -3,27 +3,27 @@
   "clocks": {
     "climate": 0.98,
     "ecology": 381,
-    "ecology_days": 5068.0,
+    "ecology_days": 5082.0,
     "evolution": 5.04,
-    "evolution_years": 14.07778,
+    "evolution_years": 14.11667,
     "geology": 0.168
   },
   "cortex": {
     "canonical_llm_enabled": false,
     "compressed_cohorts": 81,
     "last_actions": {
-      "avoid": 30,
-      "explore": 53,
-      "forage": 26,
-      "mate": 57,
-      "rest": 25,
-      "socialize": 44
+      "avoid": 20,
+      "explore": 60,
+      "forage": 21,
+      "mate": 64,
+      "rest": 28,
+      "socialize": 43
     },
-    "lifetime_decisions": 74912,
-    "mean_controller_gate": 0.13296,
+    "lifetime_decisions": 76244,
+    "mean_controller_gate": 0.13288,
     "mean_hidden_neurons": 3.996,
-    "mean_plasticity": 0.22033,
-    "resolved_brains": 235,
+    "mean_plasticity": 0.22026,
+    "resolved_brains": 236,
     "schema": 1
   },
   "created_utc": "2026-08-08T22:26:00+00:00",
@@ -35,8 +35,8 @@
     "started_generation": 0
   },
   "extinct_species": 0,
-  "generation": 383,
-  "last_evolved_utc": "2026-12-01T01:54:48+00:00",
+  "generation": 384,
+  "last_evolved_utc": "2026-12-02T02:14:09+00:00",
   "living_species": 3,
   "name": "PHYLUM",
   "next_pathogen_id": 7,
@@ -62,7 +62,7 @@
   "statistics": {
     "active_pathogens": 6,
     "competition_links": 0,
-    "largest_population_ever": 869.44,
+    "largest_population_ever": 870.83,
     "largest_range_ever": 37,
     "most_descendants": "pale filament",
     "oldest_living_lineage": "pale filament",
@@ -86,29 +86,29 @@
       "ruins": 0
     }
   },
-  "total_population": 1395.69,
+  "total_population": 1398.45,
   "vivarium": {
     "checkpoint_days": 14,
     "cohorts": 81,
-    "explicit_organisms": 235,
+    "explicit_organisms": 236,
     "last_checkpoint": {
-      "births": 18.26,
+      "births": 21.908,
       "death_causes": {
-        "age": 22.374
+        "age": 19.146
       },
-      "deaths": 22.374,
+      "deaths": 19.146,
       "extreme_weather_days": 0,
-      "observation_index": 383,
+      "observation_index": 384,
       "observed_predation": 0,
-      "population_after": 1395.688,
-      "population_before": 1399.802,
-      "sim_day_end": 5068.0,
-      "sim_day_start": 5054.0,
+      "population_after": 1398.451,
+      "population_before": 1395.688,
+      "sim_day_end": 5082.0,
+      "sim_day_start": 5068.0,
       "simulated_days": 14
     },
-    "observation_index": 383,
+    "observation_index": 384,
     "schema": 1,
-    "sim_day": 5068.0,
-    "sim_year": 14.0778
+    "sim_day": 5082.0,
+    "sim_year": 14.1167
   }
 }
