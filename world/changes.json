@@ -2,42 +2,16 @@
   "ended_interactions": [],
   "events": [
     {
-      "generation": 390,
+      "generation": 391,
       "kind": "observation",
       "subject": "world",
-      "text": "VIVARIUM advances 14 simulated days to year 14.35."
+      "text": "VIVARIUM advances 14 simulated days to year 14.39."
     }
   ],
-  "from_generation": 389,
+  "from_generation": 390,
   "lineages": [
     {
       "centroid_from": [
-        38.097,
-        12.161
-      ],
-      "centroid_to": [
-        38.097,
-        12.161
-      ],
-      "genetic_diversity_after": 0.09327,
-      "genetic_diversity_before": 0.09268,
-      "id": "sp-00003",
-      "infection_peak_after": 0,
-      "infection_peak_before": 0,
-      "movement": 0.0,
-      "name": "glass mote",
-      "population_after": 376.03,
-      "population_before": 372.37,
-      "population_delta": 3.66,
-      "population_percent": 0.98,
-      "range_after": 31,
-      "range_before": 31,
-      "range_delta": 0,
-      "role": "producer",
-      "status": "living"
-    },
-    {
-      "centroid_from": [
         18.647,
         8.588
       ],
@@ -45,17 +19,17 @@
         18.647,
         8.588
       ],
-      "genetic_diversity_after": 0.04848,
-      "genetic_diversity_before": 0.04829,
+      "genetic_diversity_after": 0.0487,
+      "genetic_diversity_before": 0.04848,
       "id": "sp-00001",
       "infection_peak_after": 0,
       "infection_peak_before": 0,
       "movement": 0.0,
       "name": "pale filament",
-      "population_after": 886.44,
-      "population_before": 883.27,
-      "population_delta": 3.16,
-      "population_percent": 0.36,
+      "population_after": 890.24,
+      "population_before": 886.44,
+      "population_delta": 3.81,
+      "population_percent": 0.43,
       "range_after": 34,
       "range_before": 34,
       "range_delta": 0,
@@ -71,19 +45,45 @@
         26.333,
         23.476
       ],
-      "genetic_diversity_after": 0.11636,
-      "genetic_diversity_before": 0.11616,
+      "genetic_diversity_after": 0.11656,
+      "genetic_diversity_before": 0.11636,
       "id": "sp-00002",
       "infection_peak_after": 0,
       "infection_peak_before": 0,
       "movement": 0.0,
       "name": "silt frond",
-      "population_after": 159.38,
-      "population_before": 159.43,
-      "population_delta": -0.04,
-      "population_percent": -0.03,
+      "population_after": 157.33,
+      "population_before": 159.38,
+      "population_delta": -2.06,
+      "population_percent": -1.29,
       "range_after": 21,
       "range_before": 21,
+      "range_delta": 0,
+      "role": "producer",
+      "status": "living"
+    },
+    {
+      "centroid_from": [
+        38.097,
+        12.161
+      ],
+      "centroid_to": [
+        38.097,
+        12.161
+      ],
+      "genetic_diversity_after": 0.09331,
+      "genetic_diversity_before": 0.09327,
+      "id": "sp-00003",
+      "infection_peak_after": 0,
+      "infection_peak_before": 0,
+      "movement": 0.0,
+      "name": "glass mote",
+      "population_after": 376.64,
+      "population_before": 376.03,
+      "population_delta": 0.61,
+      "population_percent": 0.16,
+      "range_after": 31,
+      "range_before": 31,
       "range_delta": 0,
       "role": "producer",
       "status": "living"
@@ -92,11 +92,11 @@
   "markers": [
     {
       "glyph": "\u2022",
-      "id": "ev-000390-00",
+      "id": "ev-000391-00",
       "kind": "observation",
       "position": null,
       "subject": "world",
-      "text": "VIVARIUM advances 14 simulated days to year 14.35."
+      "text": "VIVARIUM advances 14 simulated days to year 14.39."
     }
   ],
   "new_interactions": [],
@@ -116,13 +116,13 @@
     "occupied_after": 86,
     "occupied_before": 86,
     "occupied_delta": 0,
-    "population_after": 1421.85,
-    "population_before": 1415.07,
-    "population_delta": 6.78,
-    "population_percent": 0.48,
+    "population_after": 1424.21,
+    "population_before": 1421.85,
+    "population_delta": 2.36,
+    "population_percent": 0.17,
     "resolved_pathogens": 0,
     "resources_delta": 0.0,
     "temperature_delta": 0.0
   },
-  "to_generation": 390
+  "to_generation": 391
 }
