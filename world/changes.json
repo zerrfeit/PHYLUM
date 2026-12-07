@@ -2,37 +2,37 @@
   "ended_interactions": [],
   "events": [
     {
-      "generation": 391,
+      "generation": 392,
       "kind": "observation",
       "subject": "world",
-      "text": "VIVARIUM advances 14 simulated days to year 14.39."
+      "text": "VIVARIUM advances 14 simulated days to year 14.43."
     }
   ],
-  "from_generation": 390,
+  "from_generation": 391,
   "lineages": [
     {
       "centroid_from": [
-        18.647,
-        8.588
+        38.097,
+        12.161
       ],
       "centroid_to": [
-        18.647,
-        8.588
+        38.062,
+        12.094
       ],
-      "genetic_diversity_after": 0.0487,
-      "genetic_diversity_before": 0.04848,
-      "id": "sp-00001",
+      "genetic_diversity_after": 0.09379,
+      "genetic_diversity_before": 0.09331,
+      "id": "sp-00003",
       "infection_peak_after": 0,
       "infection_peak_before": 0,
-      "movement": 0.0,
-      "name": "pale filament",
-      "population_after": 890.24,
-      "population_before": 886.44,
-      "population_delta": 3.81,
-      "population_percent": 0.43,
-      "range_after": 34,
-      "range_before": 34,
-      "range_delta": 0,
+      "movement": 0.076,
+      "name": "glass mote",
+      "population_after": 379.56,
+      "population_before": 376.64,
+      "population_delta": 2.93,
+      "population_percent": 0.78,
+      "range_after": 32,
+      "range_before": 31,
+      "range_delta": 1,
       "role": "producer",
       "status": "living"
     },
@@ -45,17 +45,17 @@
         26.333,
         23.476
       ],
-      "genetic_diversity_after": 0.11656,
-      "genetic_diversity_before": 0.11636,
+      "genetic_diversity_after": 0.11675,
+      "genetic_diversity_before": 0.11656,
       "id": "sp-00002",
       "infection_peak_after": 0,
       "infection_peak_before": 0,
       "movement": 0.0,
       "name": "silt frond",
-      "population_after": 157.33,
-      "population_before": 159.38,
-      "population_delta": -2.06,
-      "population_percent": -1.29,
+      "population_after": 158.33,
+      "population_before": 157.33,
+      "population_delta": 1.0,
+      "population_percent": 0.64,
       "range_after": 21,
       "range_before": 21,
       "range_delta": 0,
@@ -64,26 +64,26 @@
     },
     {
       "centroid_from": [
-        38.097,
-        12.161
+        18.647,
+        8.588
       ],
       "centroid_to": [
-        38.097,
-        12.161
+        18.647,
+        8.588
       ],
-      "genetic_diversity_after": 0.09331,
-      "genetic_diversity_before": 0.09327,
-      "id": "sp-00003",
+      "genetic_diversity_after": 0.04871,
+      "genetic_diversity_before": 0.0487,
+      "id": "sp-00001",
       "infection_peak_after": 0,
       "infection_peak_before": 0,
       "movement": 0.0,
-      "name": "glass mote",
-      "population_after": 376.64,
-      "population_before": 376.03,
-      "population_delta": 0.61,
-      "population_percent": 0.16,
-      "range_after": 31,
-      "range_before": 31,
+      "name": "pale filament",
+      "population_after": 891.13,
+      "population_before": 890.24,
+      "population_delta": 0.88,
+      "population_percent": 0.1,
+      "range_after": 34,
+      "range_before": 34,
       "range_delta": 0,
       "role": "producer",
       "status": "living"
@@ -92,11 +92,11 @@
   "markers": [
     {
       "glyph": "\u2022",
-      "id": "ev-000391-00",
+      "id": "ev-000392-00",
       "kind": "observation",
       "position": null,
       "subject": "world",
-      "text": "VIVARIUM advances 14 simulated days to year 14.39."
+      "text": "VIVARIUM advances 14 simulated days to year 14.43."
     }
   ],
   "new_interactions": [],
@@ -113,16 +113,16 @@
     "new_competition_links": 0,
     "new_pathogens": 0,
     "new_predation_links": 0,
-    "occupied_after": 86,
+    "occupied_after": 87,
     "occupied_before": 86,
-    "occupied_delta": 0,
-    "population_after": 1424.21,
-    "population_before": 1421.85,
-    "population_delta": 2.36,
-    "population_percent": 0.17,
+    "occupied_delta": 1,
+    "population_after": 1429.02,
+    "population_before": 1424.21,
+    "population_delta": 4.81,
+    "population_percent": 0.34,
     "resolved_pathogens": 0,
     "resources_delta": 0.0,
     "temperature_delta": 0.0
   },
-  "to_generation": 391
+  "to_generation": 392
 }

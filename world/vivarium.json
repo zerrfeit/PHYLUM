@@ -2,68 +2,68 @@
   "checkpoint_days": 14,
   "cortex": {
     "canonical_llm_enabled": false,
-    "compressed_cohorts": 81,
+    "compressed_cohorts": 82,
     "last_actions": {
-      "avoid": 19,
-      "explore": 66,
-      "forage": 23,
-      "mate": 56,
-      "rest": 22,
-      "socialize": 53
+      "avoid": 21,
+      "explore": 58,
+      "forage": 22,
+      "mate": 64,
+      "rest": 12,
+      "socialize": 64
     },
-    "lifetime_decisions": 77333,
-    "mean_controller_gate": 0.13276,
-    "mean_hidden_neurons": 3.987,
-    "mean_plasticity": 0.22004,
-    "resolved_brains": 239,
+    "lifetime_decisions": 78131,
+    "mean_controller_gate": 0.13294,
+    "mean_hidden_neurons": 3.988,
+    "mean_plasticity": 0.22021,
+    "resolved_brains": 241,
     "schema": 1
   },
   "engine": "VIVARIUM",
   "epoch_origin_observation": 21,
   "isolation": {},
   "last_checkpoint": {
-    "births": 25.816,
+    "births": 25.245,
     "death_causes": {
-      "age": 23.453
+      "age": 20.436
     },
-    "deaths": 23.453,
+    "deaths": 20.436,
     "extreme_weather_days": 0,
-    "observation_index": 391,
+    "observation_index": 392,
     "observed_predation": 0,
-    "population_after": 1424.208,
-    "population_before": 1421.846,
-    "sim_day_end": 5180.0,
-    "sim_day_start": 5166.0,
+    "population_after": 1429.018,
+    "population_before": 1424.208,
+    "sim_day_end": 5194.0,
+    "sim_day_start": 5180.0,
     "simulated_days": 14
   },
   "legacy_observations": 21,
-  "next_cohort_id": 3795,
-  "next_organism_id": 2323,
-  "observation_index": 391,
+  "next_cohort_id": 3813,
+  "next_organism_id": 2330,
+  "observation_index": 392,
   "schema": 1,
-  "sim_day": 5180.0,
+  "sim_day": 5194.0,
   "statistics": {
-    "cohorts": 81,
+    "cohorts": 82,
     "cortex": {
       "canonical_llm_enabled": false,
-      "compressed_cohorts": 81,
+      "compressed_cohorts": 82,
       "last_actions": {
-        "avoid": 19,
-        "explore": 66,
-        "forage": 23,
-        "mate": 56,
-        "rest": 22,
-        "socialize": 53
+        "avoid": 21,
+        "explore": 58,
+        "forage": 22,
+        "mate": 64,
+        "rest": 12,
+        "socialize": 64
       },
-      "lifetime_decisions": 77333,
-      "mean_controller_gate": 0.13276,
-      "mean_hidden_neurons": 3.987,
-      "mean_plasticity": 0.22004,
-      "resolved_brains": 239,
+      "lifetime_decisions": 78131,
+      "mean_controller_gate": 0.13294,
+      "mean_hidden_neurons": 3.988,
+      "mean_plasticity": 0.22021,
+      "resolved_brains": 241,
       "schema": 1
     },
-    "explicit_organisms": 239,
-    "sim_year": 14.38889
+    "explicit_organisms": 241,
+    "sim_year": 14.42778
   },
   "year_days": 360
 }

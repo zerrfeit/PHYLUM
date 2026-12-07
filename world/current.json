@@ -3,27 +3,27 @@
   "clocks": {
     "climate": 0.98,
     "ecology": 381,
-    "ecology_days": 5180.0,
+    "ecology_days": 5194.0,
     "evolution": 5.04,
-    "evolution_years": 14.38889,
+    "evolution_years": 14.42778,
     "geology": 0.168
   },
   "cortex": {
     "canonical_llm_enabled": false,
-    "compressed_cohorts": 81,
+    "compressed_cohorts": 82,
     "last_actions": {
-      "avoid": 19,
-      "explore": 66,
-      "forage": 23,
-      "mate": 56,
-      "rest": 22,
-      "socialize": 53
+      "avoid": 21,
+      "explore": 58,
+      "forage": 22,
+      "mate": 64,
+      "rest": 12,
+      "socialize": 64
     },
-    "lifetime_decisions": 77333,
-    "mean_controller_gate": 0.13276,
-    "mean_hidden_neurons": 3.987,
-    "mean_plasticity": 0.22004,
-    "resolved_brains": 239,
+    "lifetime_decisions": 78131,
+    "mean_controller_gate": 0.13294,
+    "mean_hidden_neurons": 3.988,
+    "mean_plasticity": 0.22021,
+    "resolved_brains": 241,
     "schema": 1
   },
   "created_utc": "2026-08-08T22:26:00+00:00",
@@ -35,13 +35,13 @@
     "started_generation": 0
   },
   "extinct_species": 0,
-  "generation": 391,
-  "last_evolved_utc": "2026-12-06T20:26:42+00:00",
+  "generation": 392,
+  "last_evolved_utc": "2026-12-07T07:59:41+00:00",
   "living_species": 3,
   "name": "PHYLUM",
   "next_pathogen_id": 7,
   "next_species_id": 4,
-  "occupied_cells": 86,
+  "occupied_cells": 87,
   "root_lineage": "PHYLUM/origin",
   "schema_version": 15,
   "seed": 314159265,
@@ -62,7 +62,7 @@
   "statistics": {
     "active_pathogens": 6,
     "competition_links": 0,
-    "largest_population_ever": 890.24,
+    "largest_population_ever": 891.13,
     "largest_range_ever": 37,
     "most_descendants": "pale filament",
     "oldest_living_lineage": "pale filament",
@@ -86,29 +86,29 @@
       "ruins": 0
     }
   },
-  "total_population": 1424.21,
+  "total_population": 1429.02,
   "vivarium": {
     "checkpoint_days": 14,
-    "cohorts": 81,
-    "explicit_organisms": 239,
+    "cohorts": 82,
+    "explicit_organisms": 241,
     "last_checkpoint": {
-      "births": 25.816,
+      "births": 25.245,
       "death_causes": {
-        "age": 23.453
+        "age": 20.436
       },
-      "deaths": 23.453,
+      "deaths": 20.436,
       "extreme_weather_days": 0,
-      "observation_index": 391,
+      "observation_index": 392,
       "observed_predation": 0,
-      "population_after": 1424.208,
-      "population_before": 1421.846,
-      "sim_day_end": 5180.0,
-      "sim_day_start": 5166.0,
+      "population_after": 1429.018,
+      "population_before": 1424.208,
+      "sim_day_end": 5194.0,
+      "sim_day_start": 5180.0,
       "simulated_days": 14
     },
-    "observation_index": 391,
+    "observation_index": 392,
     "schema": 1,
-    "sim_day": 5180.0,
-    "sim_year": 14.3889
+    "sim_day": 5194.0,
+    "sim_year": 14.4278
   }
 }
