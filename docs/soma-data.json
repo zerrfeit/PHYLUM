@@ -34,10 +34,10 @@
     "innovations": [],
     "life_cycle": {
       "cohorts": {
-        "adult": 574.796,
-        "elder": 38.308,
-        "juvenile": 188.91,
-        "propagule": 90.532
+        "adult": 574.637,
+        "elder": 38.137,
+        "juvenile": 188.333,
+        "propagule": 88.85
       },
       "development": "direct",
       "lifespan_generations": 3.853,
@@ -64,7 +64,7 @@
       "respiration": "air-exchange",
       "thermoregulation": "ectothermic"
     },
-    "population": 892.55,
+    "population": 889.96,
     "reproduction": {
       "courtship": "chemical",
       "fertilization": "propagule-exchange",
@@ -90,20 +90,20 @@
         "sd": 0.01749
       },
       "defense": {
-        "mean": 0.29512,
-        "sd": 0.02989
+        "mean": 0.29503,
+        "sd": 0.02988
       },
       "fecundity": {
-        "mean": 0.42408,
-        "sd": 0.02989
+        "mean": 0.42404,
+        "sd": 0.02988
       },
       "sensory": {
-        "mean": 0.25415,
-        "sd": 0.02989
+        "mean": 0.25414,
+        "sd": 0.02988
       },
       "speed": {
-        "mean": 0.39283,
-        "sd": 0.02989
+        "mean": 0.39282,
+        "sd": 0.02988
       }
     }
   },
@@ -142,10 +142,10 @@
     "innovations": [],
     "life_cycle": {
       "cohorts": {
-        "adult": 100.555,
-        "elder": 10.435,
-        "juvenile": 34.073,
-        "propagule": 14.185
+        "adult": 100.634,
+        "elder": 10.426,
+        "juvenile": 34.063,
+        "propagule": 14.084
       },
       "development": "spore-cycle",
       "lifespan_generations": 6.718,
@@ -172,7 +172,7 @@
       "respiration": "air-exchange",
       "thermoregulation": "ectothermic"
     },
-    "population": 159.25,
+    "population": 159.21,
     "reproduction": {
       "courtship": "chemical",
       "fertilization": "propagule-exchange",
@@ -194,24 +194,24 @@
     "symbioses": [],
     "variation": {
       "body_size": {
-        "mean": 0.86153,
-        "sd": 0.03164
+        "mean": 0.86172,
+        "sd": 0.03167
       },
       "defense": {
-        "mean": 0.13595,
-        "sd": 0.03673
+        "mean": 0.13593,
+        "sd": 0.03675
       },
       "fecundity": {
-        "mean": 0.36107,
-        "sd": 0.03673
+        "mean": 0.36106,
+        "sd": 0.03675
       },
       "sensory": {
-        "mean": 0.41879,
-        "sd": 0.03673
+        "mean": 0.41873,
+        "sd": 0.03675
       },
       "speed": {
-        "mean": 0.24558,
-        "sd": 0.03673
+        "mean": 0.24565,
+        "sd": 0.03675
       }
     }
   },
@@ -250,10 +250,10 @@
     "innovations": [],
     "life_cycle": {
       "cohorts": {
-        "adult": 239.595,
-        "elder": 22.385,
-        "juvenile": 81.577,
-        "propagule": 37.055
+        "adult": 239.915,
+        "elder": 22.412,
+        "juvenile": 81.832,
+        "propagule": 37.726
       },
       "development": "direct",
       "lifespan_generations": 6.207,
@@ -280,7 +280,7 @@
       "respiration": "air-exchange",
       "thermoregulation": "ectothermic"
     },
-    "population": 380.61,
+    "population": 381.88,
     "reproduction": {
       "courtship": "chemical",
       "fertilization": "propagule-exchange",
@@ -302,24 +302,24 @@
     "symbioses": [],
     "variation": {
       "body_size": {
-        "mean": 0.4381,
-        "sd": 0.01508
+        "mean": 0.43822,
+        "sd": 0.01509
       },
       "defense": {
-        "mean": 0.21363,
-        "sd": 0.03441
+        "mean": 0.21361,
+        "sd": 0.03444
       },
       "fecundity": {
-        "mean": 0.48482,
-        "sd": 0.03441
+        "mean": 0.48484,
+        "sd": 0.03444
       },
       "sensory": {
-        "mean": 0.22928,
-        "sd": 0.03441
+        "mean": 0.22931,
+        "sd": 0.03444
       },
       "speed": {
         "mean": 0.44224,
-        "sd": 0.03441
+        "sd": 0.03444
       }
     }
   }
