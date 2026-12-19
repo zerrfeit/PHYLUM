@@ -1,7 +1,7 @@
 [
   {
     "born_generation": 0,
-    "current_generation": 415,
+    "current_generation": 416,
     "ecology": {
       "behavior": [
         "wandering"
@@ -22,41 +22,41 @@
     },
     "extinct_generation": null,
     "extinction_cause": null,
-    "genetic_diversity": 0.05023,
+    "genetic_diversity": 0.05048,
     "genome": {
-      "aggression": 0.088996,
-      "aquatic": 0.146035,
+      "aggression": 0.089,
+      "aquatic": 0.146045,
       "armor": 0.05698,
-      "attack": 0.087224,
-      "autotrophy": 0.898724,
-      "body_size": 0.585629,
+      "attack": 0.087217,
+      "autotrophy": 0.898725,
+      "body_size": 0.585689,
       "burrowing": 0.08458,
-      "carnivory": 0.017654,
-      "complexity": 0.044153,
-      "defense": 0.294818,
-      "detritivory": 0.048355,
-      "engineering": 0.01854,
-      "fecundity": 0.423948,
-      "herbivory": 0.04999,
-      "immune": 0.326569,
-      "lifespan": 0.255144,
-      "mobility": 0.182424,
-      "moisture_pref": 0.610979,
+      "carnivory": 0.017677,
+      "complexity": 0.044139,
+      "defense": 0.294832,
+      "detritivory": 0.048353,
+      "engineering": 0.018532,
+      "fecundity": 0.423968,
+      "herbivory": 0.050017,
+      "immune": 0.326644,
+      "lifespan": 0.255154,
+      "mobility": 0.182413,
+      "moisture_pref": 0.61098,
       "nocturnal": 0.00558,
-      "recombination": 0.396088,
-      "sensory": 0.254262,
-      "sexuality": 0.771489,
-      "sociality": 0.24502,
-      "speed": 0.393085,
-      "temp_pref": 0.42192,
-      "tolerance": 0.291266
+      "recombination": 0.396084,
+      "sensory": 0.254291,
+      "sexuality": 0.771484,
+      "sociality": 0.24498,
+      "speed": 0.393082,
+      "temp_pref": 0.421852,
+      "tolerance": 0.291276
     },
-    "heterozygosity": 0.06621,
+    "heterozygosity": 0.06644,
     "id": "sp-00001",
-    "inbreeding": 0.07182,
+    "inbreeding": 0.07162,
     "infections": {},
-    "last_births": 13.859,
-    "last_deaths": 13.541,
+    "last_births": 16.512,
+    "last_deaths": 13.616,
     "last_fitness": 0.4271,
     "last_mating_success": 0.8089,
     "last_range": [],
@@ -91,20 +91,20 @@
       "memory": [
         {
           "detail": "resource-poor habitat",
-          "generation": 409,
+          "generation": 416,
           "kind": "resource",
           "position": [
             18.647,
             8.618
           ],
-          "strength": 0.0966
+          "strength": 0.2383
         }
       ],
       "modifiers": {
         "birth": 0.99777,
-        "capacity": 1.00201,
+        "capacity": 1.00496,
         "disease_mortality": 0.99282,
-        "energy_efficiency": 1.02392,
+        "energy_efficiency": 1.03101,
         "migration": 1.02735,
         "mortality": 0.99873,
         "predation_mortality": 0.96745
@@ -133,7 +133,7 @@
       ],
       "schema": 1,
       "selection_pressures": {
-        "cognition": 0.10412,
+        "cognition": 0.10413,
         "learning": 0.02989,
         "manipulation": 0.00076,
         "social": 0
@@ -175,7 +175,7 @@
       0.025524575999999993
     ],
     "plate_id": "plate-02",
-    "population": 889.631,
+    "population": 892.528,
     "range": [
       [
         20,
@@ -385,21 +385,21 @@
       "innovations": [],
       "life_cycle": {
         "cohorts": {
-          "adult": 573.1,
-          "elder": 38.12,
-          "juvenile": 188.251,
-          "propagule": 90.16
+          "adult": 574.516,
+          "elder": 38.303,
+          "juvenile": 188.891,
+          "propagule": 90.818
         },
         "development": "direct",
         "lifespan_generations": 3.853,
         "maturity_generations": 1.096
       },
       "modifiers": {
-        "birth": 1.3354,
+        "birth": 1.3349,
         "capacity": 1.0227,
         "disease_mortality": 0.9607,
         "energy_efficiency": 0.9859,
-        "mating": 1.0191,
+        "mating": 1.019,
         "mortality": 0.9626,
         "predation_mortality": 1.0
       },
@@ -457,24 +457,24 @@
       "symbioses": [],
       "variation": {
         "body_size": {
-          "mean": 0.58563,
-          "sd": 0.01758
+          "mean": 0.58569,
+          "sd": 0.0176
         },
         "defense": {
-          "mean": 0.29482,
-          "sd": 0.03002
+          "mean": 0.29483,
+          "sd": 0.03005
         },
         "fecundity": {
-          "mean": 0.42395,
-          "sd": 0.03002
+          "mean": 0.42397,
+          "sd": 0.03005
         },
         "sensory": {
-          "mean": 0.25426,
-          "sd": 0.03002
+          "mean": 0.25429,
+          "sd": 0.03005
         },
         "speed": {
-          "mean": 0.39309,
-          "sd": 0.03002
+          "mean": 0.39308,
+          "sd": 0.03005
         }
       }
     },
@@ -514,19 +514,19 @@
       }
     },
     "traits": {
-      "body_size": 0.58563,
-      "fecundity": 0.42395,
-      "mobility": 0.18242,
+      "body_size": 0.58569,
+      "fecundity": 0.42397,
+      "mobility": 0.18241,
       "moisture_pref": 0.61098,
-      "temp_pref": 0.42192,
-      "tolerance": 0.29127
+      "temp_pref": 0.42185,
+      "tolerance": 0.29128
     },
     "x": 63.824,
     "y": 30.392
   },
   {
     "born_generation": 0,
-    "current_generation": 415,
+    "current_generation": 416,
     "ecology": {
       "behavior": [
         "wandering"
@@ -547,41 +547,41 @@
     },
     "extinct_generation": null,
     "extinction_cause": null,
-    "genetic_diversity": 0.12183,
+    "genetic_diversity": 0.12201,
     "genome": {
-      "aggression": 0.147607,
-      "aquatic": 0.008061,
+      "aggression": 0.147599,
+      "aquatic": 0.008049,
       "armor": 0.09704,
-      "attack": 0.104887,
-      "autotrophy": 0.709209,
-      "body_size": 0.864134,
+      "attack": 0.104864,
+      "autotrophy": 0.709203,
+      "body_size": 0.864283,
       "burrowing": 0.17843,
-      "carnivory": 0.009546,
-      "complexity": 0.057386,
-      "defense": 0.136323,
-      "detritivory": 0.03368,
-      "engineering": 0.025093,
-      "fecundity": 0.361231,
-      "herbivory": 0.109847,
-      "immune": 0.476902,
-      "lifespan": 0.505438,
-      "mobility": 0.128792,
-      "moisture_pref": 0.732896,
+      "carnivory": 0.009525,
+      "complexity": 0.057325,
+      "defense": 0.136285,
+      "detritivory": 0.033717,
+      "engineering": 0.025138,
+      "fecundity": 0.36124,
+      "herbivory": 0.109836,
+      "immune": 0.476825,
+      "lifespan": 0.505455,
+      "mobility": 0.128802,
+      "moisture_pref": 0.732976,
       "nocturnal": 0.12849,
-      "recombination": 0.329319,
-      "sensory": 0.418722,
-      "sexuality": 0.526208,
-      "sociality": 0.329768,
-      "speed": 0.245622,
-      "temp_pref": 0.482175,
-      "tolerance": 0.308082
+      "recombination": 0.329354,
+      "sensory": 0.418733,
+      "sexuality": 0.526204,
+      "sociality": 0.329773,
+      "speed": 0.245704,
+      "temp_pref": 0.482054,
+      "tolerance": 0.308091
     },
-    "heterozygosity": 0.13209,
+    "heterozygosity": 0.13225,
     "id": "sp-00002",
-    "inbreeding": 0.01453,
+    "inbreeding": 0.01439,
     "infections": {},
-    "last_births": 4.848,
-    "last_deaths": 0.891,
+    "last_births": 1.906,
+    "last_deaths": 1.899,
     "last_fitness": 0.3995,
     "last_mating_success": 0.7969,
     "last_range": [],
@@ -622,14 +622,14 @@
             26.333,
             23.476
           ],
-          "strength": 0.2895
+          "strength": 0.2424
         }
       ],
       "modifiers": {
         "birth": 0.9979,
-        "capacity": 1.00603,
+        "capacity": 1.00505,
         "disease_mortality": 0.99102,
-        "energy_efficiency": 1.03956,
+        "energy_efficiency": 1.0372,
         "migration": 1.03383,
         "mortality": 0.99806,
         "predation_mortality": 0.95624
@@ -659,7 +659,7 @@
       ],
       "schema": 1,
       "selection_pressures": {
-        "cognition": 0.10412,
+        "cognition": 0.10413,
         "learning": 0.03741,
         "manipulation": 0.00092,
         "social": 0
@@ -700,7 +700,7 @@
       -0.021113399999999994
     ],
     "plate_id": "plate-01",
-    "population": 164.664,
+    "population": 164.671,
     "range": [
       [
         27,
@@ -800,7 +800,7 @@
         "identity": 0.28684,
         "leadership": 0.25029,
         "norm_retention": 0.25421,
-        "tolerance": 0.55842
+        "tolerance": 0.55844
       },
       "experience_generations": 62,
       "group_ids": [],
@@ -856,21 +856,21 @@
       "innovations": [],
       "life_cycle": {
         "cohorts": {
-          "adult": 103.147,
-          "elder": 10.79,
-          "juvenile": 35.233,
-          "propagule": 15.494
+          "adult": 103.538,
+          "elder": 10.787,
+          "juvenile": 35.235,
+          "propagule": 15.111
         },
         "development": "spore-cycle",
         "lifespan_generations": 6.718,
         "maturity_generations": 1.983
       },
       "modifiers": {
-        "birth": 1.2814,
+        "birth": 1.2836,
         "capacity": 1.0264,
         "disease_mortality": 0.9501,
         "energy_efficiency": 0.9883,
-        "mating": 1.0124,
+        "mating": 1.0132,
         "mortality": 0.9465,
         "predation_mortality": 1.0
       },
@@ -928,24 +928,24 @@
       "symbioses": [],
       "variation": {
         "body_size": {
-          "mean": 0.86413,
-          "sd": 0.03213
+          "mean": 0.86428,
+          "sd": 0.03215
         },
         "defense": {
-          "mean": 0.13632,
-          "sd": 0.03718
+          "mean": 0.13628,
+          "sd": 0.0372
         },
         "fecundity": {
-          "mean": 0.36123,
-          "sd": 0.03718
+          "mean": 0.36124,
+          "sd": 0.0372
         },
         "sensory": {
-          "mean": 0.41872,
-          "sd": 0.03718
+          "mean": 0.41873,
+          "sd": 0.0372
         },
         "speed": {
-          "mean": 0.24562,
-          "sd": 0.03718
+          "mean": 0.2457,
+          "sd": 0.0372
         }
       }
     },
@@ -953,7 +953,7 @@
       "capacities": {
         "construction": 0.14844,
         "cultural_storage": 0.31343,
-        "innovation": 0.21703,
+        "innovation": 0.21704,
         "language": 0.28707,
         "material_skill": 0.14734,
         "transmission": 0.13561
@@ -985,19 +985,19 @@
       }
     },
     "traits": {
-      "body_size": 0.86413,
-      "fecundity": 0.36123,
-      "mobility": 0.12879,
-      "moisture_pref": 0.7329,
-      "temp_pref": 0.48218,
-      "tolerance": 0.30808
+      "body_size": 0.86428,
+      "fecundity": 0.36124,
+      "mobility": 0.1288,
+      "moisture_pref": 0.73298,
+      "temp_pref": 0.48205,
+      "tolerance": 0.30809
     },
     "x": 89.444,
     "y": 79.921
   },
   {
     "born_generation": 0,
-    "current_generation": 415,
+    "current_generation": 416,
     "ecology": {
       "behavior": [
         "wandering"
@@ -1008,7 +1008,7 @@
       "morphology": {
         "appendages": 3,
         "armor": "soft",
-        "body_scale": 0.436,
+        "body_scale": 0.437,
         "profile": "producer",
         "sensory": "simple",
         "symmetry": "bilateral"
@@ -1018,41 +1018,41 @@
     },
     "extinct_generation": null,
     "extinction_cause": null,
-    "genetic_diversity": 0.09873,
+    "genetic_diversity": 0.09907,
     "genome": {
-      "aggression": 0.07533,
-      "aquatic": 0.151357,
+      "aggression": 0.075319,
+      "aquatic": 0.151391,
       "armor": 0.12014,
-      "attack": 0.181428,
-      "autotrophy": 0.910444,
-      "body_size": 0.436681,
+      "attack": 0.181425,
+      "autotrophy": 0.910439,
+      "body_size": 0.43659,
       "burrowing": 0.10386,
-      "carnivory": 0.068815,
-      "complexity": 0.049595,
-      "defense": 0.213695,
-      "detritivory": 0.164105,
-      "engineering": 0.011582,
+      "carnivory": 0.06881,
+      "complexity": 0.049573,
+      "defense": 0.213698,
+      "detritivory": 0.164103,
+      "engineering": 0.011585,
       "fecundity": 0.484536,
-      "herbivory": 0.09508,
-      "immune": 0.317185,
-      "lifespan": 0.518293,
-      "mobility": 0.24071,
-      "moisture_pref": 0.546934,
+      "herbivory": 0.095066,
+      "immune": 0.31712,
+      "lifespan": 0.518289,
+      "mobility": 0.240719,
+      "moisture_pref": 0.546799,
       "nocturnal": 0.16502,
-      "recombination": 0.271761,
-      "sensory": 0.228761,
-      "sexuality": 0.613334,
-      "sociality": 0.431858,
-      "speed": 0.441974,
-      "temp_pref": 0.574711,
-      "tolerance": 0.249493
+      "recombination": 0.271757,
+      "sensory": 0.228798,
+      "sexuality": 0.61334,
+      "sociality": 0.431822,
+      "speed": 0.442009,
+      "temp_pref": 0.574742,
+      "tolerance": 0.24949
     },
-    "heterozygosity": 0.11083,
+    "heterozygosity": 0.11114,
     "id": "sp-00003",
-    "inbreeding": 0.03301,
+    "inbreeding": 0.03275,
     "infections": {},
-    "last_births": 5.739,
-    "last_deaths": 8.439,
+    "last_births": 6.024,
+    "last_deaths": 3.359,
     "last_fitness": 0.1836,
     "last_mating_success": 0.7932,
     "last_range": [],
@@ -1093,14 +1093,14 @@
             38.536,
             12.143
           ],
-          "strength": 0.1054
+          "strength": 0.0881
         }
       ],
       "modifiers": {
         "birth": 1.0001,
-        "capacity": 1.0022,
+        "capacity": 1.00184,
         "disease_mortality": 0.99246,
-        "energy_efficiency": 1.02951,
+        "energy_efficiency": 1.02865,
         "migration": 1.02925,
         "mortality": 0.99832,
         "predation_mortality": 0.95562
@@ -1134,7 +1134,7 @@
       ],
       "schema": 1,
       "selection_pressures": {
-        "cognition": 0.10412,
+        "cognition": 0.10413,
         "learning": 0.0314,
         "manipulation": 0.00049,
         "social": 0
@@ -1176,7 +1176,7 @@
       0.030398676000000003
     ],
     "plate_id": "plate-05",
-    "population": 411.793,
+    "population": 414.458,
     "range": [
       [
         37,
@@ -1371,21 +1371,21 @@
       "innovations": [],
       "life_cycle": {
         "cohorts": {
-          "adult": 259.317,
-          "elder": 24.078,
-          "juvenile": 88.204,
-          "propagule": 40.194
+          "adult": 260.686,
+          "elder": 24.361,
+          "juvenile": 88.819,
+          "propagule": 40.592
         },
         "development": "direct",
         "lifespan_generations": 6.207,
         "maturity_generations": 1.687
       },
       "modifiers": {
-        "birth": 1.2995,
+        "birth": 1.2989,
         "capacity": 1.0268,
         "disease_mortality": 0.963,
         "energy_efficiency": 0.9923,
-        "mating": 1.0118,
+        "mating": 1.0116,
         "mortality": 0.9555,
         "predation_mortality": 1.0
       },
@@ -1443,34 +1443,34 @@
       "symbioses": [],
       "variation": {
         "body_size": {
-          "mean": 0.43668,
-          "sd": 0.01523
+          "mean": 0.43659,
+          "sd": 0.01524
         },
         "defense": {
-          "mean": 0.21369,
-          "sd": 0.03487
+          "mean": 0.2137,
+          "sd": 0.03491
         },
         "fecundity": {
           "mean": 0.48454,
-          "sd": 0.03487
+          "sd": 0.03491
         },
         "sensory": {
-          "mean": 0.22876,
-          "sd": 0.03487
+          "mean": 0.2288,
+          "sd": 0.03491
         },
         "speed": {
-          "mean": 0.44197,
-          "sd": 0.03487
+          "mean": 0.44201,
+          "sd": 0.03491
         }
       }
     },
     "techne": {
       "capacities": {
-        "construction": 0.13947,
+        "construction": 0.13946,
         "cultural_storage": 0.29834,
         "innovation": 0.18452,
         "language": 0.275,
-        "material_skill": 0.12812,
+        "material_skill": 0.12811,
         "transmission": 0.13971
       },
       "dialect": {
@@ -1500,11 +1500,11 @@
       }
     },
     "traits": {
-      "body_size": 0.43668,
+      "body_size": 0.43659,
       "fecundity": 0.48454,
-      "mobility": 0.24071,
-      "moisture_pref": 0.54693,
-      "temp_pref": 0.57471,
+      "mobility": 0.24072,
+      "moisture_pref": 0.5468,
+      "temp_pref": 0.57474,
       "tolerance": 0.24949
     },
     "x": 128.871,
