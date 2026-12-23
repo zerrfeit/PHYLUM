@@ -2,36 +2,36 @@
   "ended_interactions": [],
   "events": [
     {
-      "generation": 426,
+      "generation": 427,
       "kind": "observation",
       "subject": "world",
-      "text": "VIVARIUM advances 14 simulated days to year 15.75."
+      "text": "VIVARIUM advances 14 simulated days to year 15.79."
     }
   ],
-  "from_generation": 425,
+  "from_generation": 426,
   "lineages": [
     {
       "centroid_from": [
-        26.333,
-        23.476
+        38.3,
+        12.167
       ],
       "centroid_to": [
-        26.333,
-        23.476
+        38.3,
+        12.167
       ],
-      "genetic_diversity_after": 0.12376,
-      "genetic_diversity_before": 0.12359,
-      "id": "sp-00002",
+      "genetic_diversity_after": 0.09899,
+      "genetic_diversity_before": 0.09923,
+      "id": "sp-00003",
       "infection_peak_after": 0,
       "infection_peak_before": 0,
       "movement": 0.0,
-      "name": "silt frond",
-      "population_after": 174.02,
-      "population_before": 171.93,
-      "population_delta": 2.09,
-      "population_percent": 1.22,
-      "range_after": 21,
-      "range_before": 21,
+      "name": "glass mote",
+      "population_after": 404.34,
+      "population_before": 407.22,
+      "population_delta": -2.88,
+      "population_percent": -0.71,
+      "range_after": 30,
+      "range_before": 30,
       "range_delta": 0,
       "role": "producer",
       "status": "living"
@@ -45,16 +45,16 @@
         18.647,
         8.618
       ],
-      "genetic_diversity_after": 0.05189,
-      "genetic_diversity_before": 0.05177,
+      "genetic_diversity_after": 0.05178,
+      "genetic_diversity_before": 0.05189,
       "id": "sp-00001",
       "infection_peak_after": 0,
       "infection_peak_before": 0,
       "movement": 0.0,
       "name": "pale filament",
-      "population_after": 899.71,
-      "population_before": 900.89,
-      "population_delta": -1.18,
+      "population_after": 898.5,
+      "population_before": 899.71,
+      "population_delta": -1.21,
       "population_percent": -0.13,
       "range_after": 34,
       "range_before": 34,
@@ -64,26 +64,26 @@
     },
     {
       "centroid_from": [
-        38.3,
-        12.167
+        26.333,
+        23.476
       ],
       "centroid_to": [
-        38.3,
-        12.167
+        26.333,
+        23.476
       ],
-      "genetic_diversity_after": 0.09923,
-      "genetic_diversity_before": 0.09914,
-      "id": "sp-00003",
+      "genetic_diversity_after": 0.12403,
+      "genetic_diversity_before": 0.12376,
+      "id": "sp-00002",
       "infection_peak_after": 0,
       "infection_peak_before": 0,
       "movement": 0.0,
-      "name": "glass mote",
-      "population_after": 407.22,
-      "population_before": 408.31,
-      "population_delta": -1.09,
-      "population_percent": -0.27,
-      "range_after": 30,
-      "range_before": 30,
+      "name": "silt frond",
+      "population_after": 173.13,
+      "population_before": 174.02,
+      "population_delta": -0.89,
+      "population_percent": -0.51,
+      "range_after": 21,
+      "range_before": 21,
       "range_delta": 0,
       "role": "producer",
       "status": "living"
@@ -92,11 +92,11 @@
   "markers": [
     {
       "glyph": "\u2022",
-      "id": "ev-000426-00",
+      "id": "ev-000427-00",
       "kind": "observation",
       "position": null,
       "subject": "world",
-      "text": "VIVARIUM advances 14 simulated days to year 15.75."
+      "text": "VIVARIUM advances 14 simulated days to year 15.79."
     }
   ],
   "new_interactions": [],
@@ -116,13 +116,13 @@
     "occupied_after": 85,
     "occupied_before": 85,
     "occupied_delta": 0,
-    "population_after": 1480.95,
-    "population_before": 1481.13,
-    "population_delta": -0.18,
-    "population_percent": -0.01,
+    "population_after": 1475.97,
+    "population_before": 1480.95,
+    "population_delta": -4.98,
+    "population_percent": -0.34,
     "resolved_pathogens": 0,
     "resources_delta": 0.0,
     "temperature_delta": 0.0
   },
-  "to_generation": 426
+  "to_generation": 427
 }
