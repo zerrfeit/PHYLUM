@@ -4,66 +4,66 @@
     "canonical_llm_enabled": false,
     "compressed_cohorts": 82,
     "last_actions": {
-      "avoid": 24,
-      "explore": 83,
+      "avoid": 26,
+      "explore": 75,
       "forage": 23,
-      "mate": 57,
-      "rest": 20,
-      "socialize": 43
+      "mate": 63,
+      "rest": 17,
+      "socialize": 54
     },
-    "lifetime_decisions": 88401,
-    "mean_controller_gate": 0.13505,
-    "mean_hidden_neurons": 4.004,
-    "mean_plasticity": 0.2228,
-    "resolved_brains": 250,
+    "lifetime_decisions": 89519,
+    "mean_controller_gate": 0.13498,
+    "mean_hidden_neurons": 4.008,
+    "mean_plasticity": 0.22272,
+    "resolved_brains": 258,
     "schema": 1
   },
   "engine": "VIVARIUM",
   "epoch_origin_observation": 21,
   "isolation": {},
   "last_checkpoint": {
-    "births": 18.93,
+    "births": 30.357,
     "death_causes": {
-      "age": 25.272
+      "age": 20.968
     },
-    "deaths": 25.272,
+    "deaths": 20.968,
     "extreme_weather_days": 0,
-    "observation_index": 431,
+    "observation_index": 432,
     "observed_predation": 0,
-    "population_after": 1476.491,
-    "population_before": 1482.831,
-    "sim_day_end": 5740.0,
-    "sim_day_start": 5726.0,
+    "population_after": 1485.881,
+    "population_before": 1476.491,
+    "sim_day_end": 5754.0,
+    "sim_day_start": 5740.0,
     "simulated_days": 14
   },
   "legacy_observations": 21,
-  "next_cohort_id": 4392,
-  "next_organism_id": 2576,
-  "observation_index": 431,
+  "next_cohort_id": 4405,
+  "next_organism_id": 2589,
+  "observation_index": 432,
   "schema": 1,
-  "sim_day": 5740.0,
+  "sim_day": 5754.0,
   "statistics": {
     "cohorts": 82,
     "cortex": {
       "canonical_llm_enabled": false,
       "compressed_cohorts": 82,
       "last_actions": {
-        "avoid": 24,
-        "explore": 83,
+        "avoid": 26,
+        "explore": 75,
         "forage": 23,
-        "mate": 57,
-        "rest": 20,
-        "socialize": 43
+        "mate": 63,
+        "rest": 17,
+        "socialize": 54
       },
-      "lifetime_decisions": 88401,
-      "mean_controller_gate": 0.13505,
-      "mean_hidden_neurons": 4.004,
-      "mean_plasticity": 0.2228,
-      "resolved_brains": 250,
+      "lifetime_decisions": 89519,
+      "mean_controller_gate": 0.13498,
+      "mean_hidden_neurons": 4.008,
+      "mean_plasticity": 0.22272,
+      "resolved_brains": 258,
       "schema": 1
     },
-    "explicit_organisms": 250,
-    "sim_year": 15.94444
+    "explicit_organisms": 258,
+    "sim_year": 15.98333
   },
   "year_days": 360
 }

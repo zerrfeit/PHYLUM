@@ -34,10 +34,10 @@
     "innovations": [],
     "life_cycle": {
       "cohorts": {
-        "adult": 581.384,
-        "elder": 38.488,
-        "juvenile": 189.945,
-        "propagule": 87.727
+        "adult": 581.512,
+        "elder": 38.653,
+        "juvenile": 190.742,
+        "propagule": 90.404
       },
       "development": "direct",
       "lifespan_generations": 3.853,
@@ -64,7 +64,7 @@
       "respiration": "air-exchange",
       "thermoregulation": "ectothermic"
     },
-    "population": 897.54,
+    "population": 901.31,
     "reproduction": {
       "courtship": "chemical",
       "fertilization": "propagule-exchange",
@@ -86,24 +86,24 @@
     "symbioses": [],
     "variation": {
       "body_size": {
-        "mean": 0.58684,
-        "sd": 0.01773
+        "mean": 0.58709,
+        "sd": 0.01776
       },
       "defense": {
-        "mean": 0.29479,
-        "sd": 0.03022
+        "mean": 0.29488,
+        "sd": 0.03025
       },
       "fecundity": {
-        "mean": 0.42413,
-        "sd": 0.03022
+        "mean": 0.42416,
+        "sd": 0.03025
       },
       "sensory": {
-        "mean": 0.25442,
-        "sd": 0.03022
+        "mean": 0.2544,
+        "sd": 0.03025
       },
       "speed": {
-        "mean": 0.39308,
-        "sd": 0.03022
+        "mean": 0.39312,
+        "sd": 0.03025
       }
     }
   },
@@ -142,10 +142,10 @@
     "innovations": [],
     "life_cycle": {
       "cohorts": {
-        "adult": 111.061,
-        "elder": 11.505,
-        "juvenile": 37.752,
-        "propagule": 16.183
+        "adult": 112.046,
+        "elder": 11.727,
+        "juvenile": 38.227,
+        "propagule": 16.593
       },
       "development": "spore-cycle",
       "lifespan_generations": 6.718,
@@ -172,7 +172,7 @@
       "respiration": "air-exchange",
       "thermoregulation": "ectothermic"
     },
-    "population": 176.5,
+    "population": 178.59,
     "reproduction": {
       "courtship": "chemical",
       "fertilization": "propagule-exchange",
@@ -194,24 +194,24 @@
     "symbioses": [],
     "variation": {
       "body_size": {
-        "mean": 0.86496,
-        "sd": 0.03241
+        "mean": 0.86527,
+        "sd": 0.03244
       },
       "defense": {
-        "mean": 0.13583,
-        "sd": 0.03747
+        "mean": 0.13581,
+        "sd": 0.03749
       },
       "fecundity": {
-        "mean": 0.36148,
-        "sd": 0.03747
+        "mean": 0.36153,
+        "sd": 0.03749
       },
       "sensory": {
-        "mean": 0.41851,
-        "sd": 0.03747
+        "mean": 0.41842,
+        "sd": 0.03749
       },
       "speed": {
-        "mean": 0.24569,
-        "sd": 0.03747
+        "mean": 0.2457,
+        "sd": 0.03749
       }
     }
   },
@@ -250,10 +250,10 @@
     "innovations": [],
     "life_cycle": {
       "cohorts": {
-        "adult": 255.136,
-        "elder": 23.538,
-        "juvenile": 86.197,
-        "propagule": 37.575
+        "adult": 255.237,
+        "elder": 23.748,
+        "juvenile": 86.954,
+        "propagule": 40.038
       },
       "development": "direct",
       "lifespan_generations": 6.207,
@@ -280,7 +280,7 @@
       "respiration": "air-exchange",
       "thermoregulation": "ectothermic"
     },
-    "population": 402.45,
+    "population": 405.98,
     "reproduction": {
       "courtship": "chemical",
       "fertilization": "propagule-exchange",
@@ -302,24 +302,24 @@
     "symbioses": [],
     "variation": {
       "body_size": {
-        "mean": 0.43524,
-        "sd": 0.0152
+        "mean": 0.43549,
+        "sd": 0.01523
       },
       "defense": {
-        "mean": 0.21368,
-        "sd": 0.03492
+        "mean": 0.21374,
+        "sd": 0.03498
       },
       "fecundity": {
-        "mean": 0.48457,
-        "sd": 0.03492
+        "mean": 0.48463,
+        "sd": 0.03498
       },
       "sensory": {
-        "mean": 0.22895,
-        "sd": 0.03492
+        "mean": 0.22889,
+        "sd": 0.03498
       },
       "speed": {
-        "mean": 0.44149,
-        "sd": 0.03492
+        "mean": 0.44153,
+        "sd": 0.03498
       }
     }
   }
