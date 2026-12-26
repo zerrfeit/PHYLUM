@@ -6,11 +6,11 @@ PHYLUM is an autonomous artificial biosphere that lives inside a Git repository.
 
 Git is not just where PHYLUM's source code lives. **Git is its fossil record.**
 
-![Current PHYLUM world](renders/current.svg?gen=000434)
+![Current PHYLUM world](renders/current.svg?gen=000435)
 
 <!-- PHYLUM:STATE:START -->
-**Observation:** `434`  
-**Simulated time:** `day 5782` / `year 16.06`  
+**Observation:** `435`  
+**Simulated time:** `day 5796` / `year 16.10`  
 **Era:** `Origin Era`  
 **Living lineages:** `3`  
 **Extinct lineages:** `0`  
@@ -19,38 +19,38 @@ Git is not just where PHYLUM's source code lives. **Git is its fossil record.**
 **Active pathogens:** `6`  
 **Predator/prey links:** `0`  
 **Dominant lineage:** `pale filament`  
-**Last checkpoint Δ:** `+3` organisms · `+0` occupied cells  
-**Latest fossil:** VIVARIUM advances 14 simulated days to year 16.06.
+**Last checkpoint Δ:** `+0` organisms · `+0` occupied cells  
+**Latest fossil:** VIVARIUM advances 14 simulated days to year 16.10.
 <!-- PHYLUM:STATE:END -->
 
 
 ## Living phylogeny
 
-![PHYLUM phylogeny](renders/phylogeny.svg?gen=000434)
+![PHYLUM phylogeny](renders/phylogeny.svg?gen=000435)
 
 ## Living food web
 
-![PHYLUM food web](renders/foodweb.svg?gen=000434)
+![PHYLUM food web](renders/foodweb.svg?gen=000435)
 
 ## Persistent groups — SOCIUS
 
-![PHYLUM SOCIUS social lineage record](renders/socius.svg?gen=000434)
+![PHYLUM SOCIUS social lineage record](renders/socius.svg?gen=000435)
 
 ## Living cultures — TECHNE
 
-![PHYLUM TECHNE cultural record](renders/techne.svg?gen=000434)
+![PHYLUM TECHNE cultural record](renders/techne.svg?gen=000435)
 
 ## Living minds — NERVE
 
-![PHYLUM NERVE ethogram](renders/nerve.svg?gen=000434)
+![PHYLUM NERVE ethogram](renders/nerve.svg?gen=000435)
 
 ## Planetary system — PALEON
 
-![PHYLUM PALEON planetary system](renders/paleon.svg?gen=000434)
+![PHYLUM PALEON planetary system](renders/paleon.svg?gen=000435)
 
 ## Living organisms — SOMA
 
-![PHYLUM SOMA field guide](renders/soma.svg?gen=000434)
+![PHYLUM SOMA field guide](renders/soma.svg?gen=000435)
 
 ## The idea
 
@@ -169,7 +169,7 @@ ORRERY is the single observatory shell for the world. Its **WORLD** view present
 
 ## Living engine — VIVARIUM
 
-Continuous time: **day 5782 / year 16.06** at observation **434**. Open [`docs/life.html`](docs/life.html) for the ORRERY **LIFE** view.
+Continuous time: **day 5796 / year 16.10** at observation **435**. Open [`docs/life.html`](docs/life.html) for the ORRERY **LIFE** view.
 
 The historical `docs/vivarium.html` URL now redirects to LIFE so there is only one observatory hierarchy.
 
