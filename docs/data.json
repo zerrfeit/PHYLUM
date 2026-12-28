@@ -12,13 +12,13 @@
     "ended_interactions": [],
     "events": [
       {
-        "generation": 441,
+        "generation": 442,
         "kind": "observation",
         "subject": "world",
-        "text": "VIVARIUM advances 14 simulated days to year 16.33."
+        "text": "VIVARIUM advances 14 simulated days to year 16.37."
       }
     ],
-    "from_generation": 440,
+    "from_generation": 441,
     "lineages": [
       {
         "centroid_from": [
@@ -29,17 +29,17 @@
           38.3,
           12.167
         ],
-        "genetic_diversity_after": 0.10088,
-        "genetic_diversity_before": 0.10014,
+        "genetic_diversity_after": 0.10148,
+        "genetic_diversity_before": 0.10088,
         "id": "sp-00003",
         "infection_peak_after": 0,
         "infection_peak_before": 0,
         "movement": 0.0,
         "name": "glass mote",
-        "population_after": 408.09,
-        "population_before": 404.7,
-        "population_delta": 3.38,
-        "population_percent": 0.84,
+        "population_after": 411.91,
+        "population_before": 408.09,
+        "population_delta": 3.83,
+        "population_percent": 0.94,
         "range_after": 30,
         "range_before": 30,
         "range_delta": 0,
@@ -48,53 +48,53 @@
       },
       {
         "centroid_from": [
-          26.333,
-          23.476
+          18.697,
+          8.636
         ],
         "centroid_to": [
-          26.333,
-          23.476
+          18.697,
+          8.636
         ],
-        "genetic_diversity_after": 0.12657,
-        "genetic_diversity_before": 0.1265,
-        "id": "sp-00002",
+        "genetic_diversity_after": 0.05357,
+        "genetic_diversity_before": 0.05345,
+        "id": "sp-00001",
         "infection_peak_after": 0,
         "infection_peak_before": 0,
         "movement": 0.0,
-        "name": "silt frond",
-        "population_after": 177.92,
-        "population_before": 174.93,
-        "population_delta": 3.0,
-        "population_percent": 1.72,
-        "range_after": 21,
-        "range_before": 21,
+        "name": "pale filament",
+        "population_after": 909.05,
+        "population_before": 905.99,
+        "population_delta": 3.06,
+        "population_percent": 0.34,
+        "range_after": 33,
+        "range_before": 33,
         "range_delta": 0,
         "role": "producer",
         "status": "living"
       },
       {
         "centroid_from": [
-          18.647,
-          8.618
+          26.333,
+          23.476
         ],
         "centroid_to": [
-          18.697,
-          8.636
+          26.333,
+          23.476
         ],
-        "genetic_diversity_after": 0.05345,
-        "genetic_diversity_before": 0.05345,
-        "id": "sp-00001",
+        "genetic_diversity_after": 0.12673,
+        "genetic_diversity_before": 0.12657,
+        "id": "sp-00002",
         "infection_peak_after": 0,
         "infection_peak_before": 0,
-        "movement": 0.053,
-        "name": "pale filament",
-        "population_after": 905.99,
-        "population_before": 905.71,
-        "population_delta": 0.28,
-        "population_percent": 0.03,
-        "range_after": 33,
-        "range_before": 34,
-        "range_delta": -1,
+        "movement": 0.0,
+        "name": "silt frond",
+        "population_after": 178.99,
+        "population_before": 177.92,
+        "population_delta": 1.07,
+        "population_percent": 0.6,
+        "range_after": 21,
+        "range_before": 21,
+        "range_delta": 0,
         "role": "producer",
         "status": "living"
       }
@@ -102,11 +102,11 @@
     "markers": [
       {
         "glyph": "\u2022",
-        "id": "ev-000441-00",
+        "id": "ev-000442-00",
         "kind": "observation",
         "position": null,
         "subject": "world",
-        "text": "VIVARIUM advances 14 simulated days to year 16.33."
+        "text": "VIVARIUM advances 14 simulated days to year 16.37."
       }
     ],
     "new_interactions": [],
@@ -124,17 +124,17 @@
       "new_pathogens": 0,
       "new_predation_links": 0,
       "occupied_after": 84,
-      "occupied_before": 85,
-      "occupied_delta": -1,
-      "population_after": 1492.0,
-      "population_before": 1485.34,
-      "population_delta": 6.66,
-      "population_percent": 0.45,
+      "occupied_before": 84,
+      "occupied_delta": 0,
+      "population_after": 1499.95,
+      "population_before": 1492.0,
+      "population_delta": 7.96,
+      "population_percent": 0.53,
       "resolved_pathogens": 0,
       "resources_delta": 0.0,
       "temperature_delta": 0.0
     },
-    "to_generation": 441
+    "to_generation": 442
   },
   "environment": {
     "ancestral_refugia": [
@@ -2432,12 +2432,6 @@
     "width": 160
   },
   "events": [
-    {
-      "generation": 42,
-      "kind": "observation",
-      "subject": "world",
-      "text": "VIVARIUM advances 14 simulated days to year 0.82."
-    },
     {
       "generation": 43,
       "kind": "observation",
@@ -4841,6 +4835,12 @@
       "kind": "observation",
       "subject": "world",
       "text": "VIVARIUM advances 14 simulated days to year 16.33."
+    },
+    {
+      "generation": 442,
+      "kind": "observation",
+      "subject": "world",
+      "text": "VIVARIUM advances 14 simulated days to year 16.37."
     }
   ],
   "history": [
@@ -12627,6 +12627,24 @@
       "sim_day": 5880.0,
       "sim_year": 16.3333,
       "temperature": 0.54039
+    },
+    {
+      "era": "Origin Era",
+      "events": [
+        "observation"
+      ],
+      "extinct": 0,
+      "generation": 442,
+      "living": 3,
+      "moisture": 0.55221,
+      "occupied_cells": 84,
+      "pathogens": 6,
+      "population": 1499.95,
+      "predation_links": 0,
+      "resources": 0.32054,
+      "sim_day": 5894.0,
+      "sim_year": 16.3722,
+      "temperature": 0.54039
     }
   ],
   "interactions": [],
@@ -12741,7 +12759,7 @@
       "born_generation": 0,
       "extinct_generation": null,
       "extinction_cause": null,
-      "genetic_diversity": 0.0534,
+      "genetic_diversity": 0.0536,
       "id": "sp-00001",
       "morphology": {
         "appendages": 3,
@@ -12755,9 +12773,9 @@
       "native_lineage": "PHYLUM/origin",
       "offspring_lineages": [],
       "parent_id": null,
-      "peak_population": 905.99,
+      "peak_population": 909.05,
       "peak_range": 37,
-      "population": 905.99,
+      "population": 909.05,
       "regions_seen": [
         "central reach",
         "northern reach",
@@ -12773,7 +12791,7 @@
       "born_generation": 0,
       "extinct_generation": null,
       "extinction_cause": null,
-      "genetic_diversity": 0.1266,
+      "genetic_diversity": 0.1267,
       "id": "sp-00002",
       "morphology": {
         "appendages": 3,
@@ -12789,7 +12807,7 @@
       "parent_id": null,
       "peak_population": 382.3,
       "peak_range": 24,
-      "population": 177.92,
+      "population": 178.99,
       "regions_seen": [
         "central reach",
         "southern reach"
@@ -12803,7 +12821,7 @@
       "born_generation": 0,
       "extinct_generation": null,
       "extinction_cause": null,
-      "genetic_diversity": 0.1009,
+      "genetic_diversity": 0.1015,
       "id": "sp-00003",
       "morphology": {
         "appendages": 3,
@@ -12819,7 +12837,7 @@
       "parent_id": null,
       "peak_population": 416.45,
       "peak_range": 32,
-      "population": 408.09,
+      "population": 411.91,
       "regions_seen": [
         "eastern reach"
       ],
@@ -12831,9 +12849,9 @@
     "clocks": {
       "climate": 1.05,
       "ecology": 433,
-      "ecology_days": 5880.0,
+      "ecology_days": 5894.0,
       "evolution": 5.4,
-      "evolution_years": 16.33333,
+      "evolution_years": 16.37222,
       "geology": 0.18
     },
     "cortex": {
@@ -12841,17 +12859,17 @@
       "compressed_cohorts": 82,
       "last_actions": {
         "avoid": 22,
-        "explore": 70,
-        "forage": 29,
-        "mate": 58,
-        "rest": 18,
-        "socialize": 58
+        "explore": 59,
+        "forage": 30,
+        "mate": 59,
+        "rest": 22,
+        "socialize": 67
       },
-      "lifetime_decisions": 86029,
-      "mean_controller_gate": 0.13498,
+      "lifetime_decisions": 89145,
+      "mean_controller_gate": 0.13506,
       "mean_hidden_neurons": 4.008,
-      "mean_plasticity": 0.22271,
-      "resolved_brains": 255,
+      "mean_plasticity": 0.22275,
+      "resolved_brains": 259,
       "schema": 1
     },
     "created_utc": "2026-08-08T22:26:00+00:00",
@@ -12863,8 +12881,8 @@
       "started_generation": 0
     },
     "extinct_species": 0,
-    "generation": 441,
-    "last_evolved_utc": "2026-12-28T06:16:16+00:00",
+    "generation": 442,
+    "last_evolved_utc": "2026-12-28T16:44:24+00:00",
     "living_species": 3,
     "name": "PHYLUM",
     "next_pathogen_id": 7,
@@ -12890,7 +12908,7 @@
     "statistics": {
       "active_pathogens": 6,
       "competition_links": 0,
-      "largest_population_ever": 905.99,
+      "largest_population_ever": 909.05,
       "largest_range_ever": 37,
       "most_descendants": "pale filament",
       "oldest_living_lineage": "pale filament",
@@ -12914,30 +12932,30 @@
         "ruins": 0
       }
     },
-    "total_population": 1492.0,
+    "total_population": 1499.95,
     "vivarium": {
       "checkpoint_days": 14,
       "cohorts": 82,
-      "explicit_organisms": 255,
+      "explicit_organisms": 259,
       "last_checkpoint": {
-        "births": 29.812,
+        "births": 26.019,
         "death_causes": {
-          "age": 23.156
+          "age": 18.064
         },
-        "deaths": 23.156,
+        "deaths": 18.064,
         "extreme_weather_days": 0,
-        "observation_index": 441,
+        "observation_index": 442,
         "observed_predation": 0,
-        "population_after": 1491.996,
-        "population_before": 1485.341,
-        "sim_day_end": 5880.0,
-        "sim_day_start": 5866.0,
+        "population_after": 1499.952,
+        "population_before": 1491.996,
+        "sim_day_end": 5894.0,
+        "sim_day_start": 5880.0,
         "simulated_days": 14
       },
-      "observation_index": 441,
+      "observation_index": 442,
       "schema": 1,
-      "sim_day": 5880.0,
-      "sim_year": 16.3333
+      "sim_day": 5894.0,
+      "sim_year": 16.3722
     }
   }
 }
