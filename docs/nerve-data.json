@@ -21,7 +21,18 @@
       "score": 0.18478,
       "tool_capability": false
     },
-    "memory": [],
+    "memory": [
+      {
+        "detail": "resource-poor habitat",
+        "generation": 445,
+        "kind": "resource",
+        "position": [
+          18.697,
+          8.636
+        ],
+        "strength": 0.3304
+      }
+    ],
     "name": "pale filament",
     "perception": {
       "modalities": [
@@ -33,7 +44,7 @@
       "social_sensitivity": 0.26358,
       "threat_sensitivity": 0.18068
     },
-    "population": 904.5,
+    "population": 906.95,
     "repertoire": [
       {
         "kind": "inherited",
@@ -104,7 +115,7 @@
           26.333,
           23.476
         ],
-        "strength": 0.2362
+        "strength": 0.1978
       }
     ],
     "name": "silt frond",
@@ -119,7 +130,7 @@
       "social_sensitivity": 0.32858,
       "threat_sensitivity": 0.18058
     },
-    "population": 178.05,
+    "population": 178.13,
     "repertoire": [
       {
         "kind": "inherited",
@@ -180,7 +191,18 @@
       "score": 0.19275,
       "tool_capability": false
     },
-    "memory": [],
+    "memory": [
+      {
+        "detail": "resource-poor habitat",
+        "generation": 445,
+        "kind": "resource",
+        "position": [
+          38.3,
+          12.167
+        ],
+        "strength": 0.333
+      }
+    ],
     "name": "glass mote",
     "perception": {
       "modalities": [
@@ -192,7 +214,7 @@
       "social_sensitivity": 0.38263,
       "threat_sensitivity": 0.16303
     },
-    "population": 410.92,
+    "population": 409.59,
     "repertoire": [
       {
         "kind": "inherited",
