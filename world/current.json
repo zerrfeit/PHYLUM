@@ -3,27 +3,27 @@
   "clocks": {
     "climate": 1.05,
     "ecology": 433,
-    "ecology_days": 6034.0,
+    "ecology_days": 6048.0,
     "evolution": 5.4,
-    "evolution_years": 16.76111,
+    "evolution_years": 16.8,
     "geology": 0.18
   },
   "cortex": {
     "canonical_llm_enabled": false,
     "compressed_cohorts": 82,
     "last_actions": {
-      "avoid": 18,
-      "explore": 65,
-      "forage": 24,
+      "avoid": 27,
+      "explore": 62,
+      "forage": 26,
       "mate": 56,
-      "rest": 17,
-      "socialize": 71
+      "rest": 19,
+      "socialize": 59
     },
-    "lifetime_decisions": 84268,
-    "mean_controller_gate": 0.13644,
+    "lifetime_decisions": 84456,
+    "mean_controller_gate": 0.13636,
     "mean_hidden_neurons": 4.012,
-    "mean_plasticity": 0.22456,
-    "resolved_brains": 251,
+    "mean_plasticity": 0.22448,
+    "resolved_brains": 249,
     "schema": 1
   },
   "created_utc": "2026-08-08T22:26:00+00:00",
@@ -35,8 +35,8 @@
     "started_generation": 0
   },
   "extinct_species": 0,
-  "generation": 452,
-  "last_evolved_utc": "2027-01-01T06:45:59+00:00",
+  "generation": 453,
+  "last_evolved_utc": "2027-01-01T19:47:12+00:00",
   "living_species": 3,
   "name": "PHYLUM",
   "next_pathogen_id": 7,
@@ -86,29 +86,29 @@
       "ruins": 0
     }
   },
-  "total_population": 1485.56,
+  "total_population": 1483.61,
   "vivarium": {
     "checkpoint_days": 14,
     "cohorts": 82,
-    "explicit_organisms": 251,
+    "explicit_organisms": 249,
     "last_checkpoint": {
-      "births": 20.508,
+      "births": 20.098,
       "death_causes": {
-        "age": 22.647
+        "age": 22.044
       },
-      "deaths": 22.647,
+      "deaths": 22.044,
       "extreme_weather_days": 0,
-      "observation_index": 452,
+      "observation_index": 453,
       "observed_predation": 0,
-      "population_after": 1485.556,
-      "population_before": 1487.694,
-      "sim_day_end": 6034.0,
-      "sim_day_start": 6020.0,
+      "population_after": 1483.61,
+      "population_before": 1485.556,
+      "sim_day_end": 6048.0,
+      "sim_day_start": 6034.0,
       "simulated_days": 14
     },
-    "observation_index": 452,
+    "observation_index": 453,
     "schema": 1,
-    "sim_day": 6034.0,
-    "sim_year": 16.7611
+    "sim_day": 6048.0,
+    "sim_year": 16.8
   }
 }
